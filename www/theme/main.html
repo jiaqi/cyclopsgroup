@@ -104,6 +104,21 @@
               LinkedIn profile
             </a>
           </li>
+          <li>
+            <span class="material-icons">email</span>
+            <a href="mailto:jiaqi.guo@gmail.com" title="Email me">
+              jiaqi.guo@gmail.com
+            </a>
+          </li>
+          <li>
+            <span class="material-icons">cookie</span>
+            <a href="javascript:void(0)"
+              title="View and manage cookie preferences"
+              onclick="CookieConsent.showPreferences()"
+            >
+              Cookie Preferences
+            </a>
+          </li>
         </ul>
       </div>
     </div>
@@ -138,6 +153,12 @@
       <div class="wy-top-placeholder"></div>
       <div class="wy-nav-content">
         <div class="content-wrap rst-content">
+          <div>
+            <img
+              alt="GitHub last commit"
+              src="https://img.shields.io/github/last-commit/jiaqi/cyclopsgroup?path=www/docs/{{ source_file }}.md"
+            />
+          </div>
           {{ page.content }}
           <div clear="both"></div>
         </div>
@@ -146,7 +167,7 @@
       {% else %}
       <div class="my-nav-content-discussion">
         <div class="content-wrap">
-          <h2>Discussion</h2>
+          <h2>Leave comments</h2>
           <p>
             To leave a comment or reaction (powered by
             <a href="https://github.com/features/discussions">GitHub Discussions</a>
@@ -189,23 +210,6 @@
           </div>
         </div>
         <div class="align-right">
-          <ul>
-            <li>
-              <span class="material-icons">email</span>
-              <a href="mailto:jiaqi.guo@gmail.com" title="Email me">
-                jiaqi.guo@gmail.com
-              </a>
-            </li>
-            <li>
-              <span class="material-icons">cookie</span>
-              <a href="javascript:void(0)"
-                title="View and manage cookie preferences"
-                onclick="CookieConsent.showPreferences()"
-              >
-                Cookie Preferences
-              </a>
-            </li>
-          </ul>
         </div>
       </div>
     </div>

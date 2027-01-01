@@ -4,7 +4,7 @@
 
 ## A career pivot
 
-In February 2026, I quit my job to start [Cloudpave](https://www.cloudpave.com). For the first time in my career, I left a job without another company waiting for me to join.
+In February 2026, I quit my job in Chime to start [Cloudpave](https://www.cloudpave.com). For the first time in my career, I left a job without another company waiting for me to join.
 
 After more than twenty years as a software engineer, I knew how to continue on that career path. It had been rewarding, and staying with it would have been a natural choice. Financially, quitting came at a substantial near-term cost: leaving meant giving up almost all of my compensation. There was also a longer-term risk: if the company did not work out, returning to employment might be harder.
 
@@ -41,6 +41,8 @@ One benefit of entrepreneurship has been having more control over my schedule. I
 My children have been moving forward too. My older child is preparing to go to college in 2027, and my younger child is doing well in tennis. We also watched more movies together during the year. With college approaching, I appreciate being more available during the time we still have together at home.
 
 That flexibility has also given me more room to change pace and explore interests such as piano and carpentry. Building a company takes plenty of attention, but having more say over when I work has helped me make room for other parts of my life too.
+
+[![Family photo, AI-enhanced](https://drive.google.com/thumbnail?id=1jFGyQV30ONNeBc-nEdn03FySVhT4Gp5t&sz=w1280){: width="720"}](https://drive.google.com/file/d/1jFGyQV30ONNeBc-nEdn03FySVhT4Gp5t/view)
 
 ## Into 2027
 

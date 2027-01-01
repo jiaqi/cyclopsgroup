@@ -12,7 +12,7 @@ The complete list of my open-source projects is on my [GitHub repositories](http
 
 Project `datamung` is a Java web application that backs up RDS MySQL database into S3 to achieve cross-region and cross-account backup. The core of it is a distributed workflow built on Amazon Simple Workflow which was just introduced to the industry at the time of the project. It was one of the winners of [the Netflix Cloud Prize](https://netflixtechblog.com/netflix-open-source-software-cloud-prize-winners-5a15d87a9ed7) in 2013. The winners were invited to the second AWS Re:Invent conference in Las Vegas to accept the award, which [was announced](https://www.youtube.com/watch?v=Waq8Y6s1Cjs) during Wener Vogel's keynote on November 14, 2013.
 
-![AWS Re:Invent](https://miro.medium.com/v2/resize:fit:640/format:webp/1*TyxQYG6iEhvystxvozDR5g.png){: width="640"}
+![AWS Re:Invent](https://miro.medium.com/v2/resize:fit:640/format:webp/1*TyxQYG6iEhvystxvozDR5g.png){: width="720"}
 
 Ironically, not long after, AWS released its own cross-region RDS backup solution, which rendered `datamung` obsolete. It was a good example that the tech giants would not hesitate to compete with open-source tools that served similar purposes. Despite the short life of the tool, it was a memorable experience to be invited to Re:Invent in person and recognized by the community.
 

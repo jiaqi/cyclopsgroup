@@ -42,7 +42,7 @@ My children have been moving forward too. My older child is preparing to go to c
 
 That flexibility has also given me more room to change pace and explore interests such as piano and carpentry. Building a company takes plenty of attention, but having more say over when I work has helped me make room for other parts of my life too.
 
-[![Family photo, AI-enhanced](https://drive.google.com/thumbnail?id=1jFGyQV30ONNeBc-nEdn03FySVhT4Gp5t&sz=w1280){: width="720"}](https://drive.google.com/file/d/1jFGyQV30ONNeBc-nEdn03FySVhT4Gp5t/view)
+[![Family photo, AI-enhanced](https://drive.google.com/thumbnail?id=1jFGyQV30ONNeBc-nEdn03FySVhT4Gp5t&sz=w1280){: width="720" referrerpolicy="no-referrer"}](https://drive.google.com/file/d/1jFGyQV30ONNeBc-nEdn03FySVhT4Gp5t/view)
 
 ## Into 2027
 

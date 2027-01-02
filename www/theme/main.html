@@ -153,12 +153,14 @@
       <div class="wy-top-placeholder"></div>
       <div class="wy-nav-content">
         <div class="content-wrap rst-content">
+          {% if created_date %}
           <div>
             <img
-              alt="GitHub last commit"
-              src="https://img.shields.io/github/last-commit/jiaqi/cyclopsgroup?path=www/docs/{{ source_file }}.md"
+              alt="Posted at {{ created_date }}"
+              src="https://img.shields.io/badge/posted-{{ created_date | replace('-', '--') }}-green?style=flat-square"
             />
           </div>
+          {% endif %}
           {{ page.content }}
           <div clear="both"></div>
         </div>

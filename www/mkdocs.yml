@@ -16,6 +16,8 @@ markdown_extensions:
       permalink: true
   - attr_list
   - md_in_html
+hooks:
+  - hooks/created_date.py
 plugins:
   - mermaid2
 extra_css:

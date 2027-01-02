@@ -2,6 +2,7 @@ target
 venv
 .vscode
 .idea
+**/__pycache__/
 *.iml
 *.log
 *.tmp
